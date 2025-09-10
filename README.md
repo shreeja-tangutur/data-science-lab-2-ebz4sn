@@ -1,0 +1,1 @@
+I am excited to go to straight to industry after graduation to become a Software Engineer!
